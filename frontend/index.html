@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vacancy Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <div id="auth-section" class="auth-wrapper">
+    <p id="auth-message" class="message hidden"></p>
+
+    <div id="login-box" class="auth-card">
+      <h1>Login</h1>
+      <form id="login-form">
+        <input type="email" id="login-email" placeholder="Enter Your Email" required>
+        <input type="password" id="login-password" placeholder="Enter Your Password" required>
+        <button type="submit">Login</button>
+      </form>
+      <p class="switch-link">
+        Don't have an account? <a href="#" id="show-register">Register</a>
+      </p>
+    </div>
+
+    <div id="register-box" class="auth-card hidden">
+      <h1>Register</h1>
+      <form id="register-form">
+        <input type="text" id="register-name" placeholder="Enter Your Name" required>
+        <input type="email" id="register-email" placeholder="Enter Your Email" required>
+        <input type="password" id="register-password" placeholder="Enter Your Password" required>
+        <button type="submit">Register</button>
+      </form>
+      <p class="switch-link">
+        Already have an account? <a href="#" id="show-login">Login</a>
+      </p>
+    </div>
+  </div>
+
+  
+  <section id="dashboard-section" class="dashboard hidden">
+    <div class="welcome">
+      <div class="welcome-top">
+        <h1>Hello, <span id="username"></span></h1>
+        <button id="logout-btn" class="logout-btn">Logout</button>
+      </div>
+      <h2>Find available vacancies and book your seat.</h2>
+    </div>
+
+    <p id="dashboard-message" class="message hidden"></p>
+
+   
+    <div class="vacancy-section">
+      <div class="section-header">
+        <h2>Available Vacancies</h2>
+        <div class="filter-box">
+          <label for="city-filter">Filter by City:</label>
+          <select id="city-filter">
+            <option value="all">All Cities</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="vacancy-list" class="vacancy-container"></div>
+    </div>
+
+    <div class="vacancy-section bookings-section">
+      <h2>My Bookings</h2>
+      <div id="my-bookings-list" class="vacancy-container"></div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
